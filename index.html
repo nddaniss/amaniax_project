@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amaniax Company</title>
+
+    <link href="src/output.css" rel="stylesheet">
+    <link rel="icon" href="img/logobulat.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet"/>
+
+</head>
+<body class="bg-[#F7C8E0]">
+
+    <!-- Amaniax's Navbar -->
+    <header class=" z-50 fixed w-full bg-[#F7C8E0]/80 backdrop-blur-md">
+        <div class="mx-10">
+            <div class=" ld:mx-auto relative flex md:max-w-screen flex-col py-4 sm:w-auto sm:flex-row sm:items-center sm:justify-between text-[#8C6239]">
+                <a class="group flex items-center" href="about_us.html">
+                    <span class="mr-2"><img class="h-18 group-hover:scale-110 transition duration-300" src="img/companylogo.png" alt="Amaniax's Logo" ></span>
+                </a>
+                <input class="peer hidden" type="checkbox" id="navbar-open" />
+                <label class="absolute right-0 mt-4 cursor-pointer text-2xl hover:text-[#b58b1f] sm:hidden" for="navbar-open">
+                     <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" preserveAspectRatio="xMidYMid meet" viewBox="0 0 448 512"><path fill="currentColor" d="M0 96c0-17.7 14.3-32 32-32h384c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zm0 160c0-17.7 14.3-32 32-32h384c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zm448 160c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32h384c17.7 0 32 14.3 32 32z" /></svg>
+                </label>
+                <nav class="peer-checked:block hidden pl-2 py-6 sm:block sm:py-0">
+                    <ul class="flex flex-col gap-y-5 sm:flex-row sm:gap-x-8 font-bold">
+                        <li class=""><a class="hover:text-[#b58b1f]" href="index.html">HOME</a></li>
+                        <li class=""><a class="hover:text-[#b58b1f]" href="about_us.html">ABOUT US</a></li>
+                        <li class=""><a class="hover:text-[#b58b1f]" href="business_units.html">BUSINESS UNITS</a></li>
+                        <li class=""><a class="hover:text-[#b58b1f]" href="#footer">CONTACT US</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Hero Section  -->
+    <section class="flex flex-col lg:flex-row gap-4 px-6 md:px-20 py-10 pt-30">
+        <div class="rounded-4xl p-6 mb-6 max-w-4xl lg:w-1/2 mx-auto">
+            <h2 class="text-4xl md:text-8xl font-bold text-[#8C6239] mb-2">Sweet Moments Begin with Amaniax</h2><br>
+            <p class="text-[#3A4A37]">At Amaniax, we believe every moment deserves to be celebrated with sweetness. Enjoy delightful dishes at our Cafe, join the fun of learning desserts at our Event, and order Catering for your special occasions.</p> <br>
+            <a href="business_units.html">
+                <button class="hover:bg-[#6BBBC3] bg-[#A6E3E9] hover:text-[#465940] text-[#8C6239] font-semibold px-4 py-2 border-2 border-[#6BBBC3] rounded-xl shadow-md transition duration-300">
+                    Explore Business Units
+                </button>
+            </a>
+            <a href="#footer">
+                <button class="hover:bg-[#6BBBC3] bg-[#A6E3E9] hover:text-[#465940] text-[#8C6239] font-semibold px-4 py-2 border-2 border-[#6BBBC3] rounded-xl shadow-md transition duration-300">
+                    Contact Us
+                </button>
+            </a>
+        </div>
+        <div class="flex justify-center mb-8 lg:w-1/2" data-aos="fade-left">
+            <img src="img/amaniax_hero.png" alt="Amaniax's Business" class="rounded-2xl shadow-xl w-auto aspect-[3/2] " />
+        </div>
+    </section>
+
+    <!-- Preview About Us -->
+    <section class="flex flex-col lg:flex-row gap-4 px-6 md:px-25 py-15">
+        <div class="flex justify-center mb-8 lg:w-1/2" data-aos="fade-right">
+            <img src="img/amaniaxbuilding.png" alt="Amaniax's Building" class="rounded-2xl shadow-xl w-auto aspect-[3/2]" />
+        </div>
+        <div class="bg-[#FFF6BD]/75 rounded-4xl shadow-md p-6 mb-6 max-w-4xl lg:w-1/2 mx-auto">
+            <h2 class="md:text-7xl font-bold text-[#8C6239] py-8 text-center">About Us</h2>
+            <p class="m-4 text-justify text-[#3A4A37]">Established in 2020, Amaniax is a culinary company devoted to creating happiness through premium desserts, food, and beverages. What began as a passion for sweet creations has grown into three core services: Amaniax Café, Amaniax Event, and Amaniax Catering. With a commitment to quality and innovation, we aim to deliver unforgettable flavors and delightful experiences in every moment.</p> <br>
+            <a href="about_us.html" class="flex justify-end">
+                <button class="hover:bg-[#6BBBC3] bg-[#A6E3E9] hover:text-[#465940] text-[#8C6239] font-semibold px-4 py-2 border-2 border-[#6BBBC3] rounded-xl shadow-md transition duration-300">
+                    Read More About Us
+                </button>
+            </a>
+        </div>
+    </section>
+    
+    <!-- Vision & Mission -->
+    <section class="flex flex-col lg:flex-row gap-4 px-6 md:px-25 py-15">
+        <div class="bg-[#A6E3E9]/75 rounded-4xl shadow-md p-6 mb-6 max-w-4xl lg:w-1/2 mx-auto">
+                <h2 class="md:text-7xl font-bold text-[#8C6239] text-center py-8">Vision</h2>
+            <div class="space-y-4 px-2">
+                <details class="border border-gray-300 hover:border-gray-500 hover:bg-[#FFF6BD]/75 rounded-lg group">
+                    <summary class="cursor-pointer text-[#465940] text-2xl px-4 py-3 font-semibold">
+                        What is Amaniax's vision?
+                    </summary>
+                    <div class="px-4 py-3 text-[#3A4A37]">
+                    <p class="text-lg text-justify">Amaniax's vision is to become a leading culinary company that brings happiness through premium desserts, food, and beverages by combining innovation, quality, and exceptional service.</p>
+                    </div>
+                </details>
+            </div>
+        </div>
+        <div class="bg-[#A6E3E9]/75 rounded-4xl shadow-md p-6 mb-6 max-w-4xl lg:w-1/2 mx-auto">
+            <h2 class="md:text-7xl font-bold text-[#8C6239] text-center py-8">Mission</h2>
+            <details class="border border-gray-300 hover:border-gray-500 hover:bg-[#FFF6BD]/75 rounded-lg group">
+                <summary class="cursor-pointer text-[#465940] text-2xl px-4 py-3 font-semibold">
+                    What is Amaniax's mission?
+                </summary>
+                <div class="px-4 py-3 text-[#3A4A37]">
+                    <ol class="px-5 list-disc text-lg text-justify">
+                        <li>To serve high-quality desserts, food, and beverages with exceptional taste.</li>
+                        <li>To create memorable culinary experiences for every customer.</li>
+                        <li>To inspire creativity through dessert workshops and training programs at Amaniax Event.</li>
+                        <li>To provide professional and reliable catering services for various occasions.</li>
+                        <li>To continuously innovate in developing new menus and services aligned with culinary trends.</li>
+                    </ol>
+                </div>
+            </details>
+        </div>
+    </section>
+
+    <!-- Preview Business Units -->
+    <div class="flex flex-col mx-auto">
+        <img src="img/border1.png" alt="" class="mx-50 px-75 py-15"> <br>
+        <h2 class="md:text-7xl font-bold text-[#8C6239] text-center py-8">Business Units</h2>
+    </div>
+    <section class="flex flex-col lg:flex-row gap-4 px-6 md:px-25 py-6">
+        <div class="bg-[#FFF6BD]/85 rounded-4xl shadow-md p-6 mb-6 max-w-3xl lg:w-1/2 mx-auto">
+            <img src="img/cafelogo.png" alt="Amaniax's Cafe Logo" class="px-15 py-8">
+            <h3 class="md:text-xl font-bold text-[#3A4A37] hover:text-[#465940] text-center py-2">-Taste Happiness in Every Bite-</h3><br>
+            <a href="business_units.html" class="flex justify-center">
+                <button class="hover:bg-[#6BBBC3] bg-[#A6E3E9] hover:text-[#465940] text-[#8C6239] font-semibold px-4 py-2 border-2 border-[#6BBBC3] rounded-xl shadow-md transition duration-300">Read More</button>
+            </a>
+        </div>
+        <div class="bg-[#FFF6BD]/85 rounded-4xl shadow-md p-6 mb-6 max-w-3xl lg:w-1/2 mx-auto">
+            <img src="img/eventlogo.png" alt="Amaniax's Event Logo" class="px-15 py-8">
+            <h3 class="md:text-xl font-bold text-[#3A4A37] text-center py-2">-Master the Art of Dessert Making-</h3><br>
+            <a href="business_units.html" class="flex justify-center">
+                <button class="hover:bg-[#6BBBC3] bg-[#A6E3E9] hover:text-[#465940] text-[#8C6239] font-semibold px-4 py-2 border-2 border-[#6BBBC3] rounded-xl shadow-md transition duration-300">Read More</button>
+            </a>
+        </div>
+        <div class="bg-[#FFF6BD]/85 rounded-4xl shadow-md p-6 mb-6 max-w-3xl lg:w-1/2 mx-auto">
+            <img src="img/cateringlogo.png" alt="Amaniax's Catering Logo" class="px-15 py-8">
+            <h3 class="md:text-xl font-bold text-[#3A4A37] text-center py-2">-Sweet Creations for Every Celebration-</h3><br>
+            <a href="business_units.html" class="flex justify-center">
+                <button class="hover:bg-[#6BBBC3] bg-[#A6E3E9] hover:text-[#465940] text-[#8C6239] font-semibold px-4 py-2 border-2 border-[#6BBBC3] rounded-xl shadow-md transition duration-300">Read More</button>
+            </a>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="bg-[#E6A9C8] h-85 py-5">
+        <div class="grid grid-cols-1 sm:grid-cols-2 sm:gap-x-10 lg:grid-cols-4 gap-y-5 lg:gap-x-15 flex-wrap justify-between" id="footer">
+            <div class="lg:pl-20" >
+                <img src="img/companylogo.png" alt="Amaniax's Logo" class="h-20">
+                <p class="text-[#3A4A37] font-semibold text-justify">Amaniax is a culinary company dedicated to creating happiness through premium desserts, food, and beverages. Established in 2020, we continue to bring sweet moments to every occasion.</p>
+            </div>
+            <div class="lg:mx-auto">
+                <h3 class="text-3xl text-center text-[#8C6239] font-bold py-2">Quick Links</h3>
+                <ul class="mt-5">
+                    <li class="mt-2.5"><a class="no-underline font-bold text-[#8C6239] hover:hover:text-[#b58b1f] hover:font-bold" href="index.html">HOME</a></li>
+                    <li class="mt-2.5"><a class="no-underline font-bold text-[#8C6239] hover:hover:text-[#b58b1f] hover:font-bold" href="about_us.html">ABOUT US</a></li>
+                    <li class="mt-2.5"><a class="no-underline font-bold text-[#8C6239] hover:hover:text-[#b58b1f] hover:font-bold" href="business_units.html">BUSINESS UNITS</a></li>
+                </ul>
+            </div>
+            <div class="lg:mx-auto">
+                <h3 class="text-3xl text-center text-[#8C6239] font-bold py-2">Contact Us</h3>
+                <ul class="mt-5">
+                    <a class="no-underline font-semibold text-[#3A4A37] hover:hover:text-[#b58b1f]" href="#address" target="_blank"><i class="fa-solid fa-location-dot"></i>  Vanilla Boulevard No. 21, Sunnyville, Indonesia</a> <br><br>
+                    <a class="no-underline font-semibold text-[#3A4A37] hover:hover:text-[#b58b1f]" href="#phone" target="_blank"><i class="fa-solid fa-phone"></i>  +62 361 555 0101</a><br><br>
+                    <a class="no-underline font-semibold text-[#3A4A37] hover:hover:text-[#b58b1f]" href="#email" target="_blank"><i class="fa-solid fa-envelope"></i>  hello@amaniax.com</a>
+                </ul>
+            </div>
+            <div class="lg:mx-auto">
+                <h3 class="text-3xl text-center text-[#8C6239] font-bold py-2">Follow Us</h3>
+                <ul class="mt-5">
+                    <a class="no-underline font-semibold text-[#3A4A37] hover:hover:text-[#b58b1f]" href="#instagram" target="_blank"><i class="fa-brands fa-square-instagram"></i>  amaniax.id</a> <br><br>
+                    <a class="no-underline font-semibold text-[#3A4A37] hover:hover:text-[#b58b1f]" href="#facebook" target="_blank"><i class="fa-brands fa-square-facebook"></i>  amaniax.id</a><br><br>
+                    <a class="no-underline font-semibold text-[#3A4A37] hover:hover:text-[#b58b1f]" href="#tiktok" target="_blank"><i class="fa-brands fa-tiktok"></i>  amaniax.id</a>
+                </ul>
+            </div>
+        </div>
+        <div class="text-center text-[#8C6239] font-semibold mt-[30px] border-t-2 border-[#8C6239] pt-5 text text-xl">
+            <p>&copy; 2025 Amaniax. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+    AOS.init({
+      duration: 600,  
+      once: false,
+      easing: 'ease-in-out',
+    });
+    </script>
+</body>
+</html>
